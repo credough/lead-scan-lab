@@ -16,6 +16,7 @@ Workshop led by **[Guan Wang](https://gdg.community.dev/)** — Principal Data S
 ## What This Is
 
 Built during the GDG Manila Build with AI workshop, this project uses Gemini CLI to run a full data pipeline straight from the terminal. Feed it raw conference lead scan data, and it cleans everything up, generates an executive report, and spits out an interactive HTML dashboard — all through natural language. The only setup needed is a GEMINI.md rules file.
+
 ---
 
 ## What We Built
