@@ -15,10 +15,7 @@ Workshop led by **[Guan Wang](https://gdg.community.dev/)** — Principal Data S
 
 ## What This Is
 
-This project demonstrates how to use **Gemini CLI** directly from your terminal to orchestrate a full data pipeline — from raw, messy conference lead scan data to a polished executive report and an interactive HTML dashboard — all driven by natural language instructions.
-
-No boilerplate. No scaffolding. Just a `GEMINI.md` rules file and a prompt.
-
+Built during the GDG Manila Build with AI workshop, this project uses Gemini CLI to run a full data pipeline straight from the terminal. Feed it raw conference lead scan data, and it cleans everything up, generates an executive report, and spits out an interactive HTML dashboard — all through natural language. The only setup needed is a GEMINI.md rules file.
 ---
 
 ## What We Built
@@ -66,7 +63,7 @@ lead-scan/
 ├── processed_leads.csv     # Cleaned & scored lead dataset
 ├── analysis_report.md      # Executive analysis report
 ├── dashboard.html          # Interactive HTML dashboard
-└── data/                   # Raw session scan files (local only)
+└── lead-scan/                   # Raw session scan files (local only)
 ```
 
 > ⚠️ Raw scan data under `lead-scan/` is not included in this repo. The processed outputs are committed for reference.
