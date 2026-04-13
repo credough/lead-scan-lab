@@ -1,0 +1,6 @@
+lead-scan/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
